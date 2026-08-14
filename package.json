@@ -1,0 +1,21 @@
+{
+  "name": "detox-mobile-pom",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Detox + TypeScript page-object model template for React Native mobile e2e",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test:unit": "jest --config e2e/jest.unit.config.js",
+    "test:e2e": "detox test -c ios.sim.debug",
+    "test:e2e:android": "detox test -c android.emu.debug"
+  },
+  "author": "GitYourCodeOn",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "detox": "^20.33.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.3.0",
+    "typescript": "^5.8.3"
+  }
+}
