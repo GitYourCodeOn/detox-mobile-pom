@@ -39,4 +39,4 @@ Unit tests cover the testID helpers only. Device e2e needs your own RN app wired
 
 ## Related open-source work
 
-For production-scale mobile e2e (API mocking, parallel CI, page objects at wallet scale), see the MetaMask Mobile contributions listed in the [e2e automation portfolio](https://github.com/GitYourCodeOn/e2e-automation-portfolio).
+For production-scale mobile e2e (API mocking, parallel CI, page objects at wallet scale), see the MetaMask Mobile contributions listed in the [e2e automation portfolio](https://github.com/andepandy/e2e-automation-portfolio).
